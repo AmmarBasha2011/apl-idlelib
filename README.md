@@ -566,4 +566,6 @@ pip install idlelib idlelib.autocomplete idlelib.autocomplete_w idlelib.autoexpa
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي idlelib، idlelib.autocomplete، idlelib.autocomplete_w، idlelib.autoexpand، idlelib.browser، idlelib.calltip، idlelib.calltip_w، idlelib.codecontext، idlelib.colorizer، idlelib.config، idlelib.config_key، idlelib.configdialog، idlelib.debugger، idlelib.debugger_r، idlelib.debugobj، idlelib.debugobj_r، idlelib.dynoption، idlelib.editor، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
