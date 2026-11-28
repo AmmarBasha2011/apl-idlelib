@@ -1,6 +1,6 @@
 # مكتبة idlelib للغة APL
 
-كلمات عربية للغة APL تلف idlelib, idlelib.autocomplete, idlelib.autocomplete_w, idlelib.autoexpand, idlelib.browser, idlelib.calltip, idlelib.calltip_w, idlelib.codecontext, idlelib.colorizer, idlelib.config, idlelib.config_key, idlelib.configdialog, idlelib.debugger, idlelib.debugger_r, idlelib.debugobj, idlelib.debugobj_r, idlelib.dynoption, idlelib.editor.
+كلمات عربية للغة APL تلف idlelib.
 
 ## التثبيت
 
@@ -16,7 +16,7 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها idlelib، idlelib.autocomplete، idlelib.autocomplete_w، idlelib.autoexpand، idlelib.browser، idlelib.calltip، idlelib.calltip_w، idlelib.codecontext، idlelib.colorizer، idlelib.config، idlelib.config_key، idlelib.configdialog، idlelib.debugger، idlelib.debugger_r، idlelib.debugobj، idlelib.debugobj_r، idlelib.dynoption، idlelib.editor، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها idlelib، فلازم تكون متسطبة:
 
 ```
 pip install idlelib idlelib.autocomplete idlelib.autocomplete_w idlelib.autoexpand idlelib.browser idlelib.calltip idlelib.calltip_w idlelib.codecontext idlelib.colorizer idlelib.config idlelib.config_key idlelib.configdialog idlelib.debugger idlelib.debugger_r idlelib.debugobj idlelib.debugobj_r idlelib.dynoption idlelib.editor
@@ -568,4 +568,4 @@ pip install idlelib idlelib.autocomplete idlelib.autocomplete_w idlelib.autoexpa
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي idlelib، idlelib.autocomplete، idlelib.autocomplete_w، idlelib.autoexpand، idlelib.browser، idlelib.calltip، idlelib.calltip_w، idlelib.codecontext، idlelib.colorizer، idlelib.config، idlelib.config_key، idlelib.configdialog، idlelib.debugger، idlelib.debugger_r، idlelib.debugobj، idlelib.debugobj_r، idlelib.dynoption، idlelib.editor، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي idlelib، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
